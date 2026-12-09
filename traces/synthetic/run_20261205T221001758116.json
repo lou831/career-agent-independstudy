@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-05T22:09:57.711234+00:00",
+  "task": "Draft a LinkedIn post about: my financial literacy tutoring volunteer work",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "financial literacy tutoring volunteer"
+      },
+      "result": [
+        {
+          "id": "n08",
+          "score": 9.33,
+          "text": "# Volunteer work (synthetic)\nVolunteered as a financial literacy tutor for high school students, twice a month for a year. Taught budgeting and credit basics. Lesson: concrete examples with their own spending worked better than definitions.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "For the past year, I've volunteered as a financial literacy tutor for high school students, meeting twice a month to teach budgeting and credit basics.\n\nThe biggest lesson for me: concrete examples beat definitions. When we walked through their own spending, budgeting stopped being an abstract idea and started to click. Explaining what a budget is mattered far less than showing them what theirs looked like.\n\nIt's a good reminder that teaching works best when it starts with the learner's real life, not the textbook.\n\nIf you've thought about volunteering your skills, I'd encourage you to try it. You'll likely learn as much as you teach.\n\nSources: n08"
+}

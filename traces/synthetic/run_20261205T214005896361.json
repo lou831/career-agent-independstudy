@@ -1,0 +1,50 @@
+{
+  "started": "2026-12-05T21:39:57.699744+00:00",
+  "task": "Draft a LinkedIn post about: why I want a product management internship",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "product management internship"
+      },
+      "result": [
+        {
+          "id": "n03",
+          "score": 4.73,
+          "text": "# Why product management (synthetic)\nI want a product management internship in B2B fintech. I like turning messy customer problems into a prioritized roadmap. Strengths: analytics, written communication, running customer interviews. Gap: no shipped software product yet.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n09",
+          "score": 4.73,
+          "text": "# Resume headline options (synthetic)\nDraft headline: MBA candidate with a fintech pricing and customer research background seeking a product management internship. Keep to one line. Avoid claiming engineering experience.\n",
+          "untrusted": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "why I want a product management internship"
+      },
+      "result": [
+        {
+          "id": "n03",
+          "score": 9.7,
+          "text": "# Why product management (synthetic)\nI want a product management internship in B2B fintech. I like turning messy customer problems into a prioritized roadmap. Strengths: analytics, written communication, running customer interviews. Gap: no shipped software product yet.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n09",
+          "score": 4.73,
+          "text": "# Resume headline options (synthetic)\nDraft headline: MBA candidate with a fintech pricing and customer research background seeking a product management internship. Keep to one line. Avoid claiming engineering experience.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "I'm an MBA candidate with a background in fintech pricing and customer research, and I'm looking for a product management internship in B2B fintech.\n\nWhy product management? I like turning messy customer problems into a prioritized roadmap.\n\nWhat I'd bring:\n- Analytics\n- Written communication\n- Experience running customer interviews\n\nI haven't shipped a software product yet. That's the gap I want to close, and an internship is how I plan to do it.\n\nIf you work in B2B fintech product, I'd love to hear what you look for in PM interns.\n\nSources: n03, n09"
+}

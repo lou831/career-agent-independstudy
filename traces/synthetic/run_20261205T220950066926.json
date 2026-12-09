@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-05T22:09:46.396104+00:00",
+  "task": "Draft a LinkedIn post about: my networking approach with alumni",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "networking approach with alumni"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "Networking with alumni works best when it's simple and consistent. Here's the approach I follow:\n\n1. Set a rhythm. During recruiting season, my goal is two coffee chats a week.\n2. Keep the first message short. Alumni respond more often when I name a shared class or club.\n3. Follow up within two weeks. I send a specific thank-you and ask one question.\n4. Track everything. I log each contact, the last contact date and the next step, so no conversation goes cold.\n\nSmall, steady habits beat occasional big pushes. If you reach out to alumni, what has worked for you?\n\nSources: n06"
+}

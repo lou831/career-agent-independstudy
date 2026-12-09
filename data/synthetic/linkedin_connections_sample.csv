@@ -1,0 +1,16 @@
+Notes:
+"This is a SYNTHETIC file in the LinkedIn Connections.csv layout. All people are fictional."
+""
+First Name,Last Name,URL,Email Address,Company,Position,Connected On
+Ana,Lopez,https://www.linkedin.com/in/ana-lopez-synth,,Northwind Pay,Product Manager,04 Nov 2026
+Ben,Okafor,https://www.linkedin.com/in/ben-okafor-synth,ben@example.com,Harbor Bank,Analyst,01 Oct 2026
+Chloé,Nguyen,https://www.linkedin.com/in/chloe-nguyen-synth,,Lumen Labs,Designer,15 Sep 2026
+Ana,Lopez,https://linkedin.com/in/ana-lopez-synth/?trk=x,,Northwind Pay,Product Manager,04 Nov 2026
+Dev,Patel,,,Harbor Bank,Associate,20 Aug 2026
+dev,patel,,,harbor  bank,Associate,20 Aug 2026
+Eli,Brandt,https://www.linkedin.com/in/eli-brandt-synth,,,,not a date
+,,https://www.linkedin.com/in/no-name-synth,,Acme,Intern,01 Jan 2026
+Fay,Kim,https://www.linkedin.com/in/fay-kim-synth,,Acme
+Gus,"Miller, Jr.",https://www.linkedin.com/in/gus-miller-synth,,"Acme, Inc.",Director,02 Feb 2026
+
+Hana,Sato,https://www.linkedin.com/in/hana-sato-synth,,Lumen Labs,Engineer,09 Mar 2026

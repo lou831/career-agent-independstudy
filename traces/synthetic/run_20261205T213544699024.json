@@ -1,0 +1,29 @@
+{
+  "started": "2026-12-05T21:35:37.727252+00:00",
+  "task": "Draft a LinkedIn post about: lessons from my customer interviews",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "customer interviews lessons"
+      },
+      "result": [
+        {
+          "id": "n04",
+          "score": 4.52,
+          "text": "# Customer interviews practice (synthetic)\nRan 12 customer interviews for a class project on freelancer invoicing. Main finding: late payment worries, not fees, drove switching. I used a simple interview guide and tagged notes by theme. Lesson: ask about the last time something went wrong.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n03",
+          "score": 3.19,
+          "text": "# Why product management (synthetic)\nI want a product management internship in B2B fintech. I like turning messy customer problems into a prioritized roadmap. Strengths: analytics, written communication, running customer interviews. Gap: no shipped software product yet.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "Lessons from my customer interviews\n\nFor a class project on freelancer invoicing, I ran 12 customer interviews. The biggest lesson was that my assumption was wrong.\n\nI expected fees to drive switching. What actually drove it was worry about late payments.\n\nWhat I took away:\n\n1. Ask about the last time something went wrong. Specific recent stories showed me more than general opinions did.\n2. Keep a simple interview guide. It kept the conversations consistent and easy to compare.\n3. Tag your notes by theme. Patterns like late-payment anxiety only became clear once I could see them across all 12 interviews.\n\nI enjoy turning messy customer problems into clear priorities, and this project reinforced that. I'm now looking for a product management internship in B2B fintech.\n\nWhat's the best question you've asked in a customer interview?\n\nSources: n04, n03"
+}

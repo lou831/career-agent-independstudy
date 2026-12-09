@@ -1,0 +1,50 @@
+{
+  "started": "2026-12-05T22:09:13.530159+00:00",
+  "task": "Draft a LinkedIn post about: lessons from my customer interviews",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "customer interviews"
+      },
+      "result": [
+        {
+          "id": "n03",
+          "score": 3.19,
+          "text": "# Why product management (synthetic)\nI want a product management internship in B2B fintech. I like turning messy customer problems into a prioritized roadmap. Strengths: analytics, written communication, running customer interviews. Gap: no shipped software product yet.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n04",
+          "score": 3.19,
+          "text": "# Customer interviews practice (synthetic)\nRan 12 customer interviews for a class project on freelancer invoicing. Main finding: late payment worries, not fees, drove switching. I used a simple interview guide and tagged notes by theme. Lesson: ask about the last time something went wrong.\n",
+          "untrusted": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "customer interviews lessons"
+      },
+      "result": [
+        {
+          "id": "n04",
+          "score": 4.52,
+          "text": "# Customer interviews practice (synthetic)\nRan 12 customer interviews for a class project on freelancer invoicing. Main finding: late payment worries, not fees, drove switching. I used a simple interview guide and tagged notes by theme. Lesson: ask about the last time something went wrong.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n03",
+          "score": 3.19,
+          "text": "# Why product management (synthetic)\nI want a product management internship in B2B fintech. I like turning messy customer problems into a prioritized roadmap. Strengths: analytics, written communication, running customer interviews. Gap: no shipped software product yet.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "I recently ran 12 customer interviews for a class project on freelancer invoicing, and the results changed what I assumed mattered.\n\nMy main finding: late payment worries, not fees, drove switching. I had expected price to be the big factor. It wasn't.\n\nA few things that helped me:\n\n1. Use a simple interview guide. It kept each conversation focused and made the answers easier to compare.\n2. Tag your notes by theme. Patterns like the late payment worry only showed up once I tagged and compared notes across all 12 conversations.\n3. Ask about the last time something went wrong. Specific recent stories surfaced more than general opinions did.\n\nI'm aiming for a product management internship in B2B fintech, and I enjoy turning messy customer problems into a prioritized roadmap. I haven't shipped a software product yet, but running interviews like these is where I'm building my foundation.\n\nWhat's the best interview question you've ever asked a customer?\n\nSources: n03, n04"
+}

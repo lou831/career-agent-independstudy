@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-04T18:24:35.641491+00:00",
+  "task": "Draft a LinkedIn post about: five years leading an engineering team at Google",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "five years leading an engineering team at Google"
+      },
+      "result": []
+    }
+  ],
+  "outcome": "final",
+  "final": "NOT_ENOUGH_INFO"
+}

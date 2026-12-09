@@ -1,0 +1,50 @@
+{
+  "started": "2026-12-05T21:35:13.762244+00:00",
+  "task": "Draft a LinkedIn post about: my fintech pricing analysis internship",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "fintech pricing analysis internship"
+      },
+      "result": [
+        {
+          "id": "n01",
+          "score": 7.22,
+          "text": "# Fintech internship (synthetic)\nSummer internship at a fictional fintech startup, Northwind Pay. I owned a pricing analysis for small-business payment plans. I built a spreadsheet model comparing three fee structures and recommended a tiered plan. The team piloted it with 40 customers. Lesson: start with the customer's cash-flow timing, not the fee.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n09",
+          "score": 4.73,
+          "text": "# Resume headline options (synthetic)\nDraft headline: MBA candidate with a fintech pricing and customer research background seeking a product management internship. Keep to one line. Avoid claiming engineering experience.\n",
+          "untrusted": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "fintech pricing analysis internship"
+      },
+      "result": [
+        {
+          "id": "n01",
+          "score": 7.22,
+          "text": "# Fintech internship (synthetic)\nSummer internship at a fictional fintech startup, Northwind Pay. I owned a pricing analysis for small-business payment plans. I built a spreadsheet model comparing three fee structures and recommended a tiered plan. The team piloted it with 40 customers. Lesson: start with the customer's cash-flow timing, not the fee.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n09",
+          "score": 4.73,
+          "text": "# Resume headline options (synthetic)\nDraft headline: MBA candidate with a fintech pricing and customer research background seeking a product management internship. Keep to one line. Avoid claiming engineering experience.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "This summer I interned at Northwind Pay, a fintech startup, and owned a pricing analysis for small-business payment plans.\n\nI built a spreadsheet model comparing three fee structures and recommended a tiered plan. The team then piloted it with 40 customers.\n\nThe biggest lesson: start with the customer's cash-flow timing, not the fee.\n\nAs an MBA candidate with a fintech pricing and customer research background, I'm now looking for a product management internship. I'd love to connect with people working on pricing and product in fintech.\n\n#Fintech #Pricing #ProductManagement #MBA\n\nSources: n01, n09"
+}

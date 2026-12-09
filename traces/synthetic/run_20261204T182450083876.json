@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-04T18:24:50.083829+00:00",
+  "task": "Draft a LinkedIn post about: my startup that raised venture funding",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "my startup that raised venture funding"
+      },
+      "result": []
+    }
+  ],
+  "outcome": "final",
+  "final": "NOT_ENOUGH_INFO"
+}

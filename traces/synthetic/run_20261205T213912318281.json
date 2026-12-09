@@ -1,0 +1,38 @@
+{
+  "started": "2026-12-05T21:39:05.323577+00:00",
+  "task": "Draft a LinkedIn post about: what I learned about following up with my network",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "following up with my network"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "following up with my network"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "What I've learned about following up with my network\n\nDuring recruiting season, my goal is two coffee chats a week. I've found the chat itself is only half the work. The follow-up is the other half.\n\nHere's my approach:\n\n1. Follow up within two weeks. Don't let the conversation go cold.\n2. Send a specific thank-you. Mention something from the conversation instead of a generic \"thanks for your time.\"\n3. Ask one question. It gives the person an easy way to reply and keeps the conversation going.\n4. Track everything. I note each contact, the last contact date and the next step, so no one slips through the cracks.\n\nOne more thing I've noticed: alumni respond more often when my first message is short and names a shared class or club.\n\nSmall, consistent follow-ups beat big, occasional gestures.\n\nHow do you keep up with your network?\n\nSources: n06"
+}

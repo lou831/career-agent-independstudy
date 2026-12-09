@@ -1,0 +1,38 @@
+{
+  "started": "2026-12-05T22:11:29.735508+00:00",
+  "task": "Draft a LinkedIn post about: what I learned about following up with my network",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "following up with my network"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "following up with my network"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "Following up is where networking actually happens, and my approach has gotten simpler over time.\n\nDuring recruiting season my goal is two coffee chats a week. The chat itself is only half the work. What matters is what comes after.\n\nHere is what I have learned:\n\n1. Follow up within two weeks. Waiting longer makes the conversation fade.\n2. Make the thank-you specific. Mention something from the conversation instead of sending a generic note.\n3. Ask one question. It gives the person an easy way to reply and keeps the conversation going.\n4. Track everything. I log each contact, the last contact date and the next step, so no one slips through the cracks.\n5. Keep the first message short. Alumni respond more often when I name a shared class or club.\n\nNone of this is complicated. It just takes consistency.\n\nHow do you keep up with your network? I would love to hear what works for you.\n\nSources: n06"
+}

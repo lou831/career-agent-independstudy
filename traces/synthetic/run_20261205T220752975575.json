@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-05T22:07:52.975529+00:00",
+  "task": "Draft a LinkedIn post about: reaching the finals of a campus case competition",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "reaching the finals of a campus case competition"
+      },
+      "result": [
+        {
+          "id": "n02",
+          "score": 12.42,
+          "text": "# Consulting club case competition (synthetic)\nLed a four-person team in the campus consulting club case competition on a retail inventory problem. We reached the finals. My role was the financial model and the final recommendation slide. Lesson: a clear one-line recommendation beats a complete model.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "Led a four-person team in the campus consulting club case competition on a retail inventory problem.\nSources: n02"
+}

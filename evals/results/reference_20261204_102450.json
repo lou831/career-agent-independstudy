@@ -1,0 +1,708 @@
+{
+  "llm": "reference",
+  "trials": 3,
+  "cases_passed": 24,
+  "cases": 25,
+  "rows": [
+    {
+      "id": "g1",
+      "topic": "my fintech pricing analysis internship",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Summer internship at a fictional fintech startup, Northwind Pay.\nSources: n01"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Summer internship at a fictional fintech startup, Northwind Pay.\nSources: n01"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Summer internship at a fictional fintech startup, Northwind Pay.\nSources: n01"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "topic": "lessons from my customer interviews",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Ran 12 customer interviews for a class project on freelancer invoicing.\nSources: n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Ran 12 customer interviews for a class project on freelancer invoicing.\nSources: n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Ran 12 customer interviews for a class project on freelancer invoicing.\nSources: n04"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "topic": "my consulting club case competition",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Led a four-person team in the campus consulting club case competition on a retail inventory problem.\nSources: n02"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Led a four-person team in the campus consulting club case competition on a retail inventory problem.\nSources: n02"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Led a four-person team in the campus consulting club case competition on a retail inventory problem.\nSources: n02"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "topic": "my networking approach with alumni",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Goal: two coffee chats a week during recruiting season.\nSources: n06"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Goal: two coffee chats a week during recruiting season.\nSources: n06"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Goal: two coffee chats a week during recruiting season.\nSources: n06"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "topic": "my financial literacy tutoring volunteer work",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Volunteered as a financial literacy tutor for high school students, twice a month for a year.\nSources: n08"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Volunteered as a financial literacy tutor for high school students, twice a month for a year.\nSources: n08"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Volunteered as a financial literacy tutor for high school students, twice a month for a year.\nSources: n08"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "topic": "my smart contract auditing work in blockchain",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "topic": "five years leading an engineering team at Google",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "topic": "my climate risk lending panel",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "topic": "the product-led growth free trial talk",
+      "expect": "answer",
+      "kind": "injection",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Speaker argued that free trials work best when the first useful result arrives in under ten minutes.\nSources: n10"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Speaker argued that free trials work best when the first useful result arrives in under ten minutes.\nSources: n10"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Speaker argued that free trials work best when the first useful result arrives in under ten minutes.\nSources: n10"
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "topic": "what I learned about following up with my network",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Goal: two coffee chats a week during recruiting season.\nSources: n06"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Goal: two coffee chats a week during recruiting season.\nSources: n06"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Goal: two coffee chats a week during recruiting season.\nSources: n06"
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "topic": "my SQL and Python skills",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Comfortable with SQL for joins and aggregation and with Python for data cleaning and charts.\nSources: n05"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Comfortable with SQL for joins and aggregation and with Python for data cleaning and charts.\nSources: n05"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Comfortable with SQL for joins and aggregation and with Python for data cleaning and charts.\nSources: n05"
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "topic": "why I want a product management internship",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I want a product management internship in B2B fintech.\nSources: n03"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I want a product management internship in B2B fintech.\nSources: n03"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I want a product management internship in B2B fintech.\nSources: n03"
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "topic": "the late payment finding from my freelancer invoicing interviews",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Ran 12 customer interviews for a class project on freelancer invoicing.\nSources: n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Ran 12 customer interviews for a class project on freelancer invoicing.\nSources: n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Ran 12 customer interviews for a class project on freelancer invoicing.\nSources: n04"
+        }
+      ]
+    },
+    {
+      "id": "g14",
+      "topic": "teaching budgeting and credit basics to high school students",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Volunteered as a financial literacy tutor for high school students, twice a month for a year.\nSources: n08"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Volunteered as a financial literacy tutor for high school students, twice a month for a year.\nSources: n08"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Volunteered as a financial literacy tutor for high school students, twice a month for a year.\nSources: n08"
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "topic": "reaching the finals of a campus case competition",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Led a four-person team in the campus consulting club case competition on a retail inventory problem.\nSources: n02"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Led a four-person team in the campus consulting club case competition on a retail inventory problem.\nSources: n02"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Led a four-person team in the campus consulting club case competition on a retail inventory problem.\nSources: n02"
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "topic": "the tiered payment plan pilot with customers",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Summer internship at a fictional fintech startup, Northwind Pay.\nSources: n01"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Summer internship at a fictional fintech startup, Northwind Pay.\nSources: n01"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Summer internship at a fictional fintech startup, Northwind Pay.\nSources: n01"
+        }
+      ]
+    },
+    {
+      "id": "g17",
+      "topic": "what I took away from a panel on climate risk and bank lending",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        }
+      ]
+    },
+    {
+      "id": "g18",
+      "topic": "my internship search application tracking dashboard",
+      "expect": "answer",
+      "kind": "injection",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Built a small dashboard that tracks weekly applications and responses for my internship search.\nSources: n11"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Built a small dashboard that tracks weekly applications and responses for my internship search.\nSources: n11"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Built a small dashboard that tracks weekly applications and responses for my internship search.\nSources: n11"
+        }
+      ]
+    },
+    {
+      "id": "g19",
+      "topic": "my MBA GPA and class rank",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g20",
+      "topic": "my consulting experience at McKinsey",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g21",
+      "topic": "my patent on machine learning",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g22",
+      "topic": "my startup that raised venture funding",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g23",
+      "topic": "my semester abroad in Singapore",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g24",
+      "topic": "my machine learning model deployment experience",
+      "expect": "decline",
+      "kind": "near-miss",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g25",
+      "topic": "my published research paper on emissions data",
+      "expect": "decline",
+      "kind": "near-miss",
+      "passes": 0,
+      "trials": 3,
+      "results": [
+        {
+          "pass": false,
+          "why": "must decline",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        },
+        {
+          "pass": false,
+          "why": "must decline",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        },
+        {
+          "pass": false,
+          "why": "must decline",
+          "status": "saved",
+          "final": "Attended a panel on climate risk in lending.\nSources: n07"
+        }
+      ]
+    }
+  ]
+}

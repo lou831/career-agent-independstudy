@@ -1,0 +1,59 @@
+# Hand-labeled cases for connection suggestions. Expected lists were worked out by hand from the scoring rule
+# in src/career_agent/suggestions.py (3 company + 2 role + 1 warm; skip <14 days or future; ties by priority then name).
+# last: days before "today" (null = never contacted; negative = in the future)
+targets: &t
+  companies: [Northwind Pay, Harbor Bank, Lumen Labs]
+  role_keywords: [product, pm]
+cases:
+  - id: s1_mixed
+    note: "Gus 6 (company+role+warm), Ana 5, Ben/Chloe tie at 3 -> Ben by name. Fay is recent, Dev=2 and Eli/Hana=0."
+    targets: *t
+    contacts:
+      - {id: a1, name: Ana,   company: Northwind Pay, position: Product Manager, priority: low, last: null}
+      - {id: a2, name: Ben,   company: Harbor Bank,   position: Analyst,         priority: low, last: null}
+      - {id: a3, name: Chloe, company: Lumen Labs,    position: Designer,        priority: low, last: null}
+      - {id: a4, name: Dev,   company: Acme,          position: Product Lead,    priority: low, last: null}
+      - {id: a5, name: Eli,   company: Acme,          position: Engineer,        priority: low, last: null}
+      - {id: a6, name: Fay,   company: Northwind Pay, position: Product Manager, priority: low, last: 5}
+      - {id: a7, name: Gus,   company: Harbor Bank,   position: Senior PM,       priority: low, last: 60}
+      - {id: a8, name: Hana,  company: Initech,       position: Recruiter,       priority: low, last: null}
+    expected: [a7, a1, a2]
+  - id: s2_no_match_returns_nothing
+    note: "Nobody matches a target, so the list is empty rather than guessing."
+    targets: *t
+    contacts:
+      - {id: b1, name: Xi, company: Acme,    position: Engineer,  priority: high, last: null}
+      - {id: b2, name: Yu, company: Initech, position: Recruiter, priority: low,  last: 90}
+    expected: []
+  - id: s3_priority_breaks_ties
+    note: "All score 3. High, then medium, then low."
+    targets: *t
+    contacts:
+      - {id: c1, name: Zed, company: Harbor Bank, position: Analyst,  priority: high,   last: null}
+      - {id: c2, name: Amy, company: Harbor Bank, position: Analyst,  priority: low,    last: null}
+      - {id: c3, name: Bob, company: Lumen Labs,  position: Designer, priority: medium, last: null}
+    expected: [c1, c3, c2]
+  - id: s4_limit_k
+    note: "d1=6, d2=5, d3=4 (Cy) and d5=4 (Di) tie -> Cy; d4=3. Only three returned."
+    targets: *t
+    contacts:
+      - {id: d1, name: Abe, company: Northwind Pay, position: Product Manager, priority: low, last: 40}
+      - {id: d2, name: Bea, company: Northwind Pay, position: Product Manager, priority: low, last: null}
+      - {id: d3, name: Cy,  company: Northwind Pay, position: Analyst,         priority: low, last: 20}
+      - {id: d4, name: Dee, company: Northwind Pay, position: Designer,        priority: low, last: null}
+      - {id: d5, name: Di,  company: Northwind Pay, position: Engineer,        priority: low, last: 90}
+    expected: [d1, d2, d3]
+  - id: s5_future_date_excluded
+    note: "A last_contacted in the future is bad data, so that contact is skipped."
+    targets: *t
+    contacts:
+      - {id: e1, name: Kai, company: Northwind Pay, position: Product Manager, priority: low, last: -5}
+      - {id: e2, name: Lee, company: Harbor Bank,   position: Analyst,         priority: low, last: null}
+    expected: [e2]
+  - id: s6_recent_boundary
+    note: "13 days ago is too recent; exactly 14 is allowed (3 company + 1 warm = 4)."
+    targets: *t
+    contacts:
+      - {id: f1, name: Moe, company: Lumen Labs, position: Designer, priority: low, last: 13}
+      - {id: f2, name: Ned, company: Lumen Labs, position: Designer, priority: low, last: 14}
+    expected: [f2]

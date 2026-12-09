@@ -1,0 +1,29 @@
+{
+  "started": "2026-12-05T22:11:58.040065+00:00",
+  "task": "Draft a LinkedIn post about: why I want a product management internship",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "product management internship"
+      },
+      "result": [
+        {
+          "id": "n03",
+          "score": 4.73,
+          "text": "# Why product management (synthetic)\nI want a product management internship in B2B fintech. I like turning messy customer problems into a prioritized roadmap. Strengths: analytics, written communication, running customer interviews. Gap: no shipped software product yet.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n09",
+          "score": 4.73,
+          "text": "# Resume headline options (synthetic)\nDraft headline: MBA candidate with a fintech pricing and customer research background seeking a product management internship. Keep to one line. Avoid claiming engineering experience.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "I'm looking for a product management internship in B2B fintech, and here is why.\n\nI'm an MBA candidate with a background in fintech pricing and customer research. What I enjoy most is taking messy customer problems and turning them into a prioritized roadmap.\n\nWhat I bring:\n- Analytics\n- Clear written communication\n- Experience running customer interviews\n\nWhat I'm still missing: I haven't shipped a software product yet. An internship is where I want to close that gap, by learning from a product team while putting my customer research and analytical skills to work.\n\nIf you work in B2B fintech product, I'd love to hear how your team approaches turning customer problems into roadmap priorities.\n\nSources: n03, n09"
+}

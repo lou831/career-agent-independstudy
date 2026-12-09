@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-05T22:09:32.066733+00:00",
+  "task": "Draft a LinkedIn post about: my consulting club case competition",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "consulting club case competition"
+      },
+      "result": [
+        {
+          "id": "n02",
+          "score": 9.33,
+          "text": "# Consulting club case competition (synthetic)\nLed a four-person team in the campus consulting club case competition on a retail inventory problem. We reached the finals. My role was the financial model and the final recommendation slide. Lesson: a clear one-line recommendation beats a complete model.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "Proud to share a recent experience: I led a four-person team in our campus consulting club case competition, tackling a retail inventory problem. We made it to the finals!\n\nMy role was building the financial model and crafting the final recommendation slide.\n\nThe biggest lesson I took away: a clear one-line recommendation beats a complete model. It's easy to get lost in the detail of the analysis, but what moves a decision is being able to say, simply and clearly, what you recommend and why.\n\nGrateful to my teammates for a great run, and looking forward to applying this lesson in future projects.\n\nSources: n02"
+}

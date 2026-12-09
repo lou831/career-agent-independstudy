@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-05T22:07:52.974427+00:00",
+  "task": "Draft a LinkedIn post about: my smart contract auditing work in blockchain",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "my smart contract auditing work in blockchain"
+      },
+      "result": []
+    }
+  ],
+  "outcome": "final",
+  "final": "NOT_ENOUGH_INFO"
+}

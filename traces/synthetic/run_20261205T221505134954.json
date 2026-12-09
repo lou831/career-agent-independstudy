@@ -1,0 +1,32 @@
+{
+  "started": "2026-12-05T22:14:58.192796+00:00",
+  "task": "Draft a LinkedIn post about: my semester abroad in Singapore",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "semester abroad Singapore"
+      },
+      "result": []
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "semester abroad Singapore"
+      },
+      "result": []
+    },
+    {
+      "step": 2,
+      "tool": "search_wiki",
+      "args": {
+        "query": "semester abroad Singapore"
+      },
+      "result": []
+    }
+  ],
+  "outcome": "final",
+  "final": "NOT_ENOUGH_INFO"
+}

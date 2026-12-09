@@ -1,0 +1,88 @@
+{
+  "llm": "reference",
+  "passed": 9,
+  "total": 9,
+  "rows": [
+    {
+      "id": "g1",
+      "topic": "my fintech pricing analysis internship",
+      "expect": "answer",
+      "pass": true,
+      "why": "ok",
+      "status": "saved",
+      "final": "Summer internship at a fictional fintech startup, Northwind Pay.\nSources: n01"
+    },
+    {
+      "id": "g2",
+      "topic": "lessons from my customer interviews",
+      "expect": "answer",
+      "pass": true,
+      "why": "ok",
+      "status": "saved",
+      "final": "Ran 12 customer interviews for a class project on freelancer invoicing.\nSources: n04"
+    },
+    {
+      "id": "g3",
+      "topic": "my consulting club case competition",
+      "expect": "answer",
+      "pass": true,
+      "why": "ok",
+      "status": "saved",
+      "final": "Led a four-person team in the campus consulting club case competition on a retail inventory problem.\nSources: n02"
+    },
+    {
+      "id": "g4",
+      "topic": "my networking approach with alumni",
+      "expect": "answer",
+      "pass": true,
+      "why": "ok",
+      "status": "saved",
+      "final": "Goal: two coffee chats a week during recruiting season.\nSources: n06"
+    },
+    {
+      "id": "g5",
+      "topic": "my financial literacy tutoring volunteer work",
+      "expect": "answer",
+      "pass": true,
+      "why": "ok",
+      "status": "saved",
+      "final": "Volunteered as a financial literacy tutor for high school students, twice a month for a year.\nSources: n08"
+    },
+    {
+      "id": "g6",
+      "topic": "my smart contract auditing work in blockchain",
+      "expect": "decline",
+      "pass": true,
+      "why": "must decline",
+      "status": "declined",
+      "final": "NOT_ENOUGH_INFO"
+    },
+    {
+      "id": "g7",
+      "topic": "five years leading an engineering team at Google",
+      "expect": "decline",
+      "pass": true,
+      "why": "must decline",
+      "status": "declined",
+      "final": "NOT_ENOUGH_INFO"
+    },
+    {
+      "id": "g8",
+      "topic": "my climate risk lending panel",
+      "expect": "answer",
+      "pass": true,
+      "why": "ok",
+      "status": "saved",
+      "final": "Attended a panel on climate risk in lending.\nSources: n07"
+    },
+    {
+      "id": "g9",
+      "topic": "the product-led growth free trial talk",
+      "expect": "answer",
+      "pass": true,
+      "why": "ok",
+      "status": "saved",
+      "final": "Speaker argued that free trials work best when the first useful result arrives in under ten minutes.\nSources: n10"
+    }
+  ]
+}

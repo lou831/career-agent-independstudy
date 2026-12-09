@@ -1,0 +1,38 @@
+{
+  "started": "2026-12-05T21:36:55.237995+00:00",
+  "task": "Draft a LinkedIn post about: my financial literacy tutoring volunteer work",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "financial literacy tutoring volunteer"
+      },
+      "result": [
+        {
+          "id": "n08",
+          "score": 9.33,
+          "text": "# Volunteer work (synthetic)\nVolunteered as a financial literacy tutor for high school students, twice a month for a year. Taught budgeting and credit basics. Lesson: concrete examples with their own spending worked better than definitions.\n",
+          "untrusted": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "financial literacy tutoring volunteer work"
+      },
+      "result": [
+        {
+          "id": "n08",
+          "score": 10.87,
+          "text": "# Volunteer work (synthetic)\nVolunteered as a financial literacy tutor for high school students, twice a month for a year. Taught budgeting and credit basics. Lesson: concrete examples with their own spending worked better than definitions.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "For a year, I volunteered as a financial literacy tutor for high school students, twice a month.\n\nWe covered budgeting and credit basics. The biggest lesson was about teaching, not money: concrete examples using the students' own spending worked far better than definitions.\n\nA definition of a budget is easy to forget. Looking at where your own money actually goes is not.\n\nIf you're thinking about volunteering your skills, I'd recommend it. You'll probably learn as much as you teach.\n\nSources: n08"
+}

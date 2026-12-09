@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-05T21:40:23.953781+00:00",
+  "task": "Draft a LinkedIn post about: the late payment finding from my freelancer invoicing interviews",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "late payment freelancer invoicing interviews"
+      },
+      "result": [
+        {
+          "id": "n04",
+          "score": 11.2,
+          "text": "# Customer interviews practice (synthetic)\nRan 12 customer interviews for a class project on freelancer invoicing. Main finding: late payment worries, not fees, drove switching. I used a simple interview guide and tagged notes by theme. Lesson: ask about the last time something went wrong.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "I ran 12 customer interviews for a class project on freelancer invoicing. The main finding surprised me: worries about late payment, not fees, drove switching.\n\nA few things I took from the process:\n\n- A simple interview guide was enough to get useful conversations.\n- Tagging my notes by theme made the patterns easier to see.\n- The best question I used was about the last time something went wrong. Asking for a specific recent moment gets you closer to what people actually do and care about.\n\nIf you're building for freelancers, it may be worth asking less about price and more about the stress of waiting to get paid.\n\nHave you found that customers' real reasons for switching differ from what you expected?\n\nSources: n04"
+}

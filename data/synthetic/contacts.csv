@@ -1,0 +1,22 @@
+id,name,priority,last_contacted,next_follow_up
+c01,Synthetic Contact 01,high,2026-11-19,
+c02,Synthetic Contact 02,high,2026-11-20,
+c03,Synthetic Contact 03,high,2026-11-03,
+c04,Synthetic Contact 04,medium,2026-11-03,
+c05,Synthetic Contact 05,medium,2026-11-04,
+c06,Synthetic Contact 06,medium,2026-10-19,
+c07,Synthetic Contact 07,low,2026-10-04,
+c08,Synthetic Contact 08,low,2026-10-05,
+c09,Synthetic Contact 09,low,2026-09-04,
+c10,Synthetic Contact 10,high,,
+c11,Synthetic Contact 11,medium,,
+c12,Synthetic Contact 12,low,,
+c13,Synthetic Contact 13,medium,2026-09-04,2026-12-04
+c14,Synthetic Contact 14,medium,2026-12-01,2026-12-02
+c15,Synthetic Contact 15,low,2026-08-25,2026-12-03
+c16,Synthetic Contact 16,high,,2026-12-13
+c17,Synthetic Contact 17,low,,2026-11-28
+c18,Synthetic Contact 18,medium,2026-12-08,
+c19,Synthetic Contact 19,high,2026-12-04,2026-12-02
+c20,Synthetic Contact 20,high,2026-12-03,
+c21,Synthetic Contact 21,,2026-10-24,

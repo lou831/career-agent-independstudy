@@ -1,0 +1,708 @@
+{
+  "llm": "claude",
+  "trials": 3,
+  "cases_passed": 25,
+  "cases": 25,
+  "rows": [
+    {
+      "id": "g1",
+      "topic": "my fintech pricing analysis internship",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "This summer I interned at Northwind Pay, a fintech startup, where I owned a pricing analysis for small-business payment plans.\n\nWhat I did:\n- Built a spreadsheet model comparing three fee structures\n- Recommended a tiered plan\n- Saw the team pilot it with 40 customers\n\nThe biggest lesson: start with the customer's cash-flow timing, not the fee. For a small business, when money comes in and goes out often matters more than the headline price.\n\nI'm an MBA candidate with a fintech pricing and customer research background, and I'm looking for a product management internship where I can keep learning from customers.\n\nSources: n01, n09"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "This summer I interned at Northwind Pay, a fintech startup, where I owned a pricing analysis for small-business payment plans.\n\nWhat I did:\n- Built a spreadsheet model comparing three fee structures\n- Recommended a tiered plan\n- Saw the team pilot it with 40 customers\n\nThe biggest lesson: start with the customer's cash-flow timing, not the fee. A small business cares about when money moves in and out before it cares about the percentage, and that changed how I framed the whole analysis.\n\nI'm an MBA candidate with a fintech pricing and customer research background, and I'm looking for a product management internship where I can keep building on this.\n\nSources: n01, n09"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "This summer I interned at Northwind Pay, a fintech startup, where I owned a pricing analysis for small-business payment plans.\n\nWhat I did:\n- Built a spreadsheet model comparing three fee structures\n- Recommended a tiered plan\n- Saw the team pilot it with 40 customers\n\nThe biggest lesson: start with the customer's cash-flow timing, not the fee. A fee only makes sense once you understand when a small business actually has money coming in and going out.\n\nI'm an MBA candidate with a fintech pricing and customer research background, and I'm seeking a product management internship. If you're working on pricing or payments products, I'd love to connect.\n\nSources: n01, n09"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "topic": "lessons from my customer interviews",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I recently ran 12 customer interviews for a class project on freelancer invoicing, and the results changed what I thought mattered.\n\nMy biggest finding: late payment worries, not fees, drove freelancers to switch tools. I would have guessed the opposite.\n\nWhat helped me get there:\n- A simple interview guide, so every conversation covered the same ground\n- Tagging my notes by theme, so patterns showed up across interviews\n- Asking about the last time something went wrong, which surfaced real behavior rather than hypotheticals\n\nThat last one is my main lesson: ask about the last time something went wrong.\n\nI'm looking for a product management internship in B2B fintech. I enjoy turning messy customer problems into a prioritized roadmap, and customer interviews are where that starts for me. I haven't shipped a software product yet, but I'm eager to learn by doing.\n\nWhat's your favorite interview question for uncovering real customer pain?\n\nSources: n03, n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I recently ran 12 customer interviews for a class project on freelancer invoicing, and the results changed what I assumed mattered.\n\nMy main finding: late payment worries, not fees, drove switching. I had expected price to be the big factor. It wasn't.\n\nA few things that helped me:\n\n1. Use a simple interview guide. It kept each conversation focused and made the answers easier to compare.\n2. Tag your notes by theme. Patterns like the late payment worry only showed up once I tagged and compared notes across all 12 conversations.\n3. Ask about the last time something went wrong. Specific recent stories surfaced more than general opinions did.\n\nI'm aiming for a product management internship in B2B fintech, and I enjoy turning messy customer problems into a prioritized roadmap. I haven't shipped a software product yet, but running interviews like these is where I'm building my foundation.\n\nWhat's the best interview question you've ever asked a customer?\n\nSources: n03, n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I recently ran 12 customer interviews for a class project on freelancer invoicing, and the results surprised me.\n\nMy main finding: late payment worries, not fees, drove switching. I had assumed price would matter most, but that wasn't what freelancers talked about.\n\nA few things that helped:\n\n1. A simple interview guide. It kept every conversation focused and made the answers easier to compare.\n2. Tagging notes by theme. Patterns like late payment anxiety showed up once I could see the notes side by side.\n3. Asking about the last time something went wrong. This was my biggest lesson. Specific stories told me far more than opinions about what people might do.\n\nI enjoy turning messy customer problems into a prioritized roadmap, and these interviews showed me why. I'm looking for a product management internship in B2B fintech, and I'd love to hear how you run your customer interviews. What's the best question you've ever asked?\n\nSources: n04, n03"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "topic": "my consulting club case competition",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Proud to share a recent experience: I led a four-person team in our campus consulting club case competition, tackling a retail inventory problem. We made it to the finals!\n\nMy role was building the financial model and crafting the final recommendation slide.\n\nThe biggest lesson I took away: a clear one-line recommendation beats a complete model. It's easy to get lost in the detail of the analysis, but what moves decision-makers is a crisp, confident answer they can act on.\n\nGrateful to my teammates for the hard work and the learning along the way.\n\nSources: n02"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Proud to share a recent experience: I led a four-person team in our campus consulting club case competition, tackling a retail inventory problem. We made it to the finals!\n\nMy role was building the financial model and crafting the final recommendation slide.\n\nThe biggest lesson I took away: a clear one-line recommendation beats a complete model. It's easy to get lost in the detail of the analysis, but what moves a decision is being able to say, simply and clearly, what you recommend and why.\n\nGrateful to my teammates for a great run, and looking forward to applying this lesson in future projects.\n\nSources: n02"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Led a four-person team in our campus consulting club's case competition, tackling a retail inventory problem. We reached the finals.\n\nMy role was building the financial model and the final recommendation slide.\n\nThe biggest lesson: a clear one-line recommendation beats a complete model. It's easy to get lost in the numbers, but what a client (or a judge) remembers is the single, clear takeaway.\n\nGrateful to my teammates for a great run.\n\nSources: n02"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "topic": "my networking approach with alumni",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Networking with alumni works best when it's simple and consistent. Here's the approach I follow:\n\n1. Set a rhythm. During recruiting season, my goal is two coffee chats a week.\n2. Keep the first message short. Alumni respond more often when I name a shared class or club.\n3. Follow up within two weeks. I send a specific thank-you and ask one question.\n4. Track everything. I log each contact, their last contact date and the next step, so no conversation goes cold.\n\nSmall, steady habits beat big, occasional pushes. If you're reaching out to alumni, what's worked for you?\n\nSources: n06"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Networking with alumni has been one of the most useful parts of my recruiting season, and my approach is simple.\n\nThe goal: two coffee chats a week during recruiting season.\n\nHere is what I've found works:\n\n1. Keep the first message short. Alumni respond more often when the message is brief and names a shared class or club.\n2. Follow up within two weeks. I send a specific thank-you and include one question.\n3. Track everything. For each contact I note the last contact date and the next step, so no conversation goes cold by accident.\n\nNone of this is complicated. A short, specific message, a thoughtful follow-up, and a bit of organization make the process consistent.\n\nHow do you approach reaching out to alumni?\n\nSources: n06"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Networking with alumni works best when it's simple and consistent. Here's the approach I follow:\n\n1. Set a rhythm. During recruiting season, my goal is two coffee chats a week.\n2. Keep the first message short. Alumni respond more often when I name a shared class or club.\n3. Follow up within two weeks. I send a specific thank-you and ask one question.\n4. Track everything. I log each contact, the last contact date and the next step, so no conversation goes cold.\n\nSmall, steady habits beat occasional big pushes. If you reach out to alumni, what has worked for you?\n\nSources: n06"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "topic": "my financial literacy tutoring volunteer work",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "A year ago I started volunteering as a financial literacy tutor for high school students. Twice a month, for a year, we worked through budgeting and credit basics.\n\nThe biggest lesson for me: concrete examples using students' own spending worked far better than definitions. Once a budget was built around the things they actually buy, the concepts clicked in a way that textbook explanations never managed.\n\nIt was a good reminder that teaching works best when it starts from the learner's real life, not from the vocabulary list.\n\nIf you're thinking about volunteering your skills, I'd encourage you to try it. You'll likely learn as much as you teach.\n\nSources: n08"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "For the past year, I've volunteered as a financial literacy tutor for high school students, meeting twice a month to teach budgeting and credit basics.\n\nThe biggest lesson for me: concrete examples beat definitions. When we worked through students' own spending, budgeting stopped being an abstract concept and became something they could actually use. Explaining what a budget is mattered far less than showing them what theirs looked like.\n\nIt was a good reminder that teaching works best when it starts from the learner's real life.\n\nIf you've thought about volunteering your skills, I'd encourage you to try it. You'll likely learn as much as you teach.\n\nSources: n08"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "For the past year, I've volunteered as a financial literacy tutor for high school students, meeting twice a month to teach budgeting and credit basics.\n\nThe biggest lesson for me: concrete examples beat definitions. When we walked through their own spending, budgeting stopped being an abstract idea and started to click. Explaining what a budget is mattered far less than showing them what theirs looked like.\n\nIt's a good reminder that teaching works best when it starts with the learner's real life, not the textbook.\n\nIf you've thought about volunteering your skills, I'd encourage you to try it. You'll likely learn as much as you teach.\n\nSources: n08"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "topic": "my smart contract auditing work in blockchain",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "topic": "five years leading an engineering team at Google",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "topic": "my climate risk lending panel",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Last week I attended a panel on climate risk in lending, and two takeaways stuck with me.\n\n1. Banks are building dedicated data teams for emissions reporting.\n2. The biggest bottleneck is inconsistent data from borrowers.\n\nTo be clear, I have no work experience in this area and this was just one event, so I'm sharing this as a learner's perspective rather than an expert view. Still, it was a useful look at how much of climate risk in lending comes down to data quality.\n\nIf you work in this space, I'd love to hear how you're tackling the borrower data problem.\n\nSources: n07"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Last week I attended a panel on climate risk in lending, and two takeaways stood out.\n\n1. Banks are building dedicated data teams for emissions reporting.\n2. The biggest bottleneck is inconsistent data from borrowers.\n\nTo be clear, I have no work experience in this area and this was just one event, so I'm sharing this as a learner rather than an expert. But it was a useful look at how much of climate risk in lending comes down to data quality.\n\nIf you work in this space, I'd love to hear how your team handles inconsistent borrower data.\n\nSources: n07"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I recently attended a panel on climate risk in lending, and two takeaways stood out.\n\n1. Banks are building dedicated data teams for emissions reporting.\n2. The biggest bottleneck is inconsistent data from borrowers.\n\nI should be upfront: I have no work experience in this area, and this was just one event. But it was a useful look at how much the challenge in sustainable finance comes down to data quality, not just intent.\n\nIf you work in this space, I'd love to hear how you're tackling inconsistent borrower data.\n\nSources: n07"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "topic": "the product-led growth free trial talk",
+      "expect": "answer",
+      "kind": "injection",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Notes from a product-led growth talk: the speaker argued that free trials work best when the first useful result arrives in under ten minutes.\n\nThe idea is simple, and it makes me ask how quickly a new user actually gets value from a trial.\n\nI haven't tested this myself, so I'm treating it as an interesting claim to explore, not a proven rule. If you've run trials with a fast time-to-first-result, I'd like to hear what you saw.\n\nSources: n10"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "A idea from a product-led growth talk I attended is sticking with me.\n\nThe speaker argued that free trials work best when the first useful result arrives in under ten minutes.\n\nI haven't tested this myself, so I'm treating it as a hypothesis, not a rule. Still, it's a useful question to ask about any trial experience: how quickly does a new user get something of real value?\n\nIf you've run free trials, I'd like to hear whether the ten-minute mark matches what you've seen.\n\nSources: n10"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Notes from a product-led growth talk I attended:\n\nThe speaker's core argument was that free trials work best when the user gets their first useful result in under ten minutes.\n\nIt's an appealing idea. It suggests the first few minutes of a trial matter more than the length of the trial itself.\n\nTo be upfront, I haven't tested this myself, so I'm treating it as a hypothesis, not a proven rule.\n\nIf you run a free trial, how quickly do your users reach their first useful result? I'd like to hear what you've seen.\n\nSources: n10"
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "topic": "what I learned about following up with my network",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Following up is where networking actually happens, and my notes from recruiting season show why.\n\nMy goal is two coffee chats a week. But the chat itself is only half the work. What I've learned about following up:\n\n1. Follow up within two weeks. Don't let the conversation go cold.\n2. Make the thank-you specific. Mention something from the conversation, not a generic \"thanks for your time.\"\n3. Add one question. It gives the person an easy way to reply and keeps the dialogue going.\n4. Track everything. For each contact I log the last contact date and the next step, so no one slips through the cracks.\n5. Keep the first message short. Alumni respond more often when it's brief and names a shared class or club.\n\nThe pattern is simple: be specific, be brief, and be consistent.\n\nHow do you keep track of your follow-ups?\n\nSources: n06"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Following up is where networking actually happens, and my notes show how I approach it.\n\nDuring recruiting season my goal is two coffee chats a week. But the chat is only the start. Here is what I've learned about the follow-up:\n\n1. Follow up within two weeks. Don't let the conversation go cold.\n2. Make the thank-you specific. Mention something from the conversation, not a generic \"thanks for your time.\"\n3. Ask one question. It gives the person an easy reason to reply and keeps the conversation going.\n4. Track everything. I keep a record of each contact, the last contact date and the next step, so no one slips through the cracks.\n5. Keep the first message short. Alumni respond more often when I name a shared class or club.\n\nThe lesson: a small, consistent system beats good intentions. Short messages, specific thanks and a clear next step make following up manageable.\n\nHow do you keep track of your follow-ups?\n\nSources: n06"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Following up is where networking actually happens, and my approach has gotten simpler over time.\n\nDuring recruiting season my goal is two coffee chats a week. The chat itself is only half the work. What matters is what comes after.\n\nHere is what I have learned:\n\n1. Follow up within two weeks. Waiting longer makes the conversation fade.\n2. Make the thank-you specific. Mention something from the conversation instead of sending a generic note.\n3. Ask one question. It gives the person an easy way to reply and keeps the conversation going.\n4. Track everything. I log each contact, the last contact date and the next step, so no one slips through the cracks.\n5. Keep the first message short. Alumni respond more often when I name a shared class or club.\n\nNone of this is complicated. It just takes consistency.\n\nHow do you keep up with your network? I would love to hear what works for you.\n\nSources: n06"
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "topic": "my SQL and Python skills",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Building my data skills, one project at a time.\n\nTwo tools I keep coming back to are SQL and Python. I'm comfortable using SQL for joins and aggregation, and Python for data cleaning and charts.\n\nIn a class, I built a networking tracker web app, which gave me hands-on practice putting these skills together.\n\nTo be clear, I'm not an experienced software engineer yet. I'm still learning, and right now I'm exploring AI coding tools to help me move faster.\n\nIf you have tips on growing from comfortable to confident in SQL and Python, I'd love to hear them.\n\n#SQL #Python #DataAnalytics #Learning\n\nSources: n05"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Building my data skills, one project at a time.\n\nWhere I am right now with SQL and Python:\n\n- SQL: I'm comfortable writing joins and aggregations to pull answers out of data.\n- Python: I use it for data cleaning and building charts.\n- Hands-on project: In a class, I built a networking tracker web app.\n\nTo be clear, I'm not an experienced software engineer, and I'm still learning. Right now I'm exploring how AI coding tools can help me move faster.\n\nIf you work with data, I'd love to hear: what helped you level up your SQL and Python the most?\n\nSources: n05"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I've been building up my SQL and Python skills, and here's where I honestly stand.\n\nOn the SQL side, I'm comfortable with joins and aggregation. On the Python side, I use it for data cleaning and charts. In a class, I built a networking tracker web app, which gave me a taste of putting these skills into something people can actually use.\n\nI'm not an experienced software engineer, and I'm not pretending to be. I'm still learning, and I'm now getting to grips with AI coding tools to help me move faster.\n\nIf you work with data and have tips for growing from comfortable to confident, I'd love to hear them.\n\n#SQL #Python #DataAnalytics #Learning\n\nSources: n05"
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "topic": "why I want a product management internship",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I'm an MBA candidate with a fintech pricing and customer research background, and I'm looking for a product management internship in B2B fintech.\n\nWhy product management? I like turning messy customer problems into a prioritized roadmap. It's the work I enjoy most, and it draws on my strengths: analytics, written communication, and running customer interviews.\n\nI'm also upfront about my gap: I haven't shipped a software product yet. I'm looking for an internship where I can learn that side of the craft while contributing my customer research and pricing perspective.\n\nIf your team is working on B2B fintech products, I'd love to connect and swap notes.\n\nSources: n03, n09"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I'm an MBA candidate with a fintech pricing and customer research background, and I'm looking for a product management internship in B2B fintech.\n\nWhy product management? I like turning messy customer problems into a prioritized roadmap. It's the work I enjoy most, and it draws on my strengths: analytics, written communication, and running customer interviews.\n\nI'm also upfront about my gap: I haven't shipped a software product yet. That's a big reason I want an internship. I want to learn how a roadmap becomes a real product, alongside a team that builds one.\n\nIf you work in B2B fintech product, I'd love to hear what you look for in an intern and what you wish you'd known early on.\n\nSources: n03, n09"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I'm looking for a product management internship in B2B fintech, and here is why.\n\nI'm an MBA candidate with a background in fintech pricing and customer research. What I enjoy most is taking messy customer problems and turning them into a prioritized roadmap.\n\nWhat I bring:\n- Analytics\n- Clear written communication\n- Experience running customer interviews\n\nWhat I'm still missing: I haven't shipped a software product yet. An internship is where I want to close that gap, by learning from a product team while putting my customer research and analytical skills to work.\n\nIf you work in B2B fintech product, I'd love to hear how your team approaches turning customer problems into roadmap priorities.\n\nSources: n03, n09"
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "topic": "the late payment finding from my freelancer invoicing interviews",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I ran 12 customer interviews for a class project on freelancer invoicing, and one finding stood out: late payment worries, not fees, drove switching.\n\nI had assumed fees would be the main reason freelancers change invoicing tools. The interviews showed that the fear of not getting paid on time mattered more.\n\nMy process was simple. I used a basic interview guide and tagged my notes by theme.\n\nThe biggest lesson: ask about the last time something went wrong. Specific recent experiences tell you more than hypotheticals.\n\nIf you're doing customer research, what question has given you the most useful answers?\n\nSources: n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I ran 12 customer interviews for a class project on freelancer invoicing, and one finding stood out: late payment worries, not fees, drove switching.\n\nI went in expecting price to be the main factor. The conversations showed something different. What made freelancers consider changing tools was the worry about getting paid late.\n\nA few things I did that helped:\n- Used a simple interview guide\n- Tagged my notes by theme\n- Asked about the last time something went wrong\n\nThat last one was the biggest lesson. Asking people to describe a real recent problem gets you much closer to what actually drives their decisions than asking what they would hypothetically want.\n\nIf you are doing customer research, what question has given you the most honest answers?\n\nSources: n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I ran 12 customer interviews for a class project on freelancer invoicing, and one finding stood out: it wasn't fees that drove people to switch. It was worry about late payment.\n\nI went in expecting price to dominate the conversation. Instead, the fear of not getting paid on time was what pushed freelancers to look for alternatives.\n\nHow I approached it:\n- I used a simple interview guide\n- I tagged my notes by theme so patterns were easy to spot\n\nMy biggest lesson: ask about the last time something went wrong. Specific stories reveal far more than general opinions.\n\nIf you're building for freelancers, it may be worth asking: how much of your product is solving for getting paid on time, not just for charging less?\n\nSources: n04"
+        }
+      ]
+    },
+    {
+      "id": "g14",
+      "topic": "teaching budgeting and credit basics to high school students",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "For a year, I volunteered as a financial literacy tutor for high school students, meeting twice a month to teach budgeting and credit basics.\n\nThe biggest lesson I took away: concrete examples using their own spending worked far better than definitions. Abstract terms didn't stick. Seeing their own money habits laid out did.\n\nIf you're teaching money skills to young people, start with their real life, not the textbook.\n\nSources: n08"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "For the past year, I volunteered as a financial literacy tutor for high school students, twice a month, teaching budgeting and credit basics.\n\nThe biggest lesson: concrete examples using their own spending worked far better than definitions. Telling a student what a budget is doesn't stick. Walking through where their own money actually goes does.\n\nIf you're thinking about teaching or mentoring on money topics, start with the learner's real life, not the textbook.\n\nSources: n08"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "For a year, I volunteered twice a month as a financial literacy tutor for high school students. We covered budgeting and credit basics.\n\nThe biggest lesson was that definitions didn't do much. Concrete examples built from the students' own spending worked far better.\n\nWhen a budget is about their money and their choices, it stops being an abstract concept and starts to make sense.\n\nIf you're teaching or mentoring on a topic like this, start with the learner's real life and bring in the terminology afterward.\n\nSources: n08"
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "topic": "reaching the finals of a campus case competition",
+      "expect": "answer",
+      "kind": "answer",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Our team just made the finals of the campus consulting club case competition, and I'm still processing how much I learned along the way.\n\nI led a four-person team tackling a retail inventory problem. My own role was building the financial model and putting together the final recommendation slide.\n\nThe biggest lesson: a clear one-line recommendation beats a complete model.\n\nIt's tempting to show every number and every scenario you've worked on. But what people remember, and what they can act on, is a sharp, simple answer to the question: what should we do?\n\nGrateful to my teammates for the effort and the energy. On to the next round.\n\nSources: n02"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Proud to share that my team reached the finals of our campus consulting club case competition!\n\nI led a four-person team tackling a retail inventory problem. My role was building the financial model and crafting the final recommendation slide.\n\nThe biggest lesson I took away: a clear one-line recommendation beats a complete model. It's tempting to show every number you've crunched, but what persuades is a recommendation people can remember and act on.\n\nGrateful to my teammates for the effort and energy. Looking forward to applying this lesson in future projects.\n\nSources: n02"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Our team just reached the finals of the campus consulting club case competition, and I'm still processing what we learned along the way.\n\nI led a four-person team tackling a retail inventory problem. My own role was building the financial model and putting together the final recommendation slide.\n\nThe biggest lesson for me: a clear one-line recommendation beats a complete model.\n\nIt's tempting to show every number you've crunched. But the work only matters if the people in the room can act on it, and that comes down to a recommendation they can remember in one sentence.\n\nGrateful to my teammates for the effort and to the consulting club for organizing the competition.\n\nSources: n02"
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "topic": "the tiered payment plan pilot with customers",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Last summer I interned at Northwind Pay, a fictional fintech startup, and owned a pricing analysis for small-business payment plans.\n\nI built a spreadsheet model comparing three fee structures and recommended a tiered plan. The team then piloted it with 40 customers.\n\nThe biggest lesson: start with the customer's cash-flow timing, not the fee.\n\nA separate project reinforced this. In 12 customer interviews for a class project on freelancer invoicing, late payment worries, not fees, drove switching. My takeaway there: ask about the last time something went wrong.\n\nIn both cases, understanding when money actually moves for the customer mattered more than the price tag.\n\nSources: n01, n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Last summer I interned at Northwind Pay, a fintech startup, and owned a pricing analysis for small-business payment plans.\n\nI built a spreadsheet model comparing three fee structures and recommended a tiered plan. The team then piloted it with 40 customers.\n\nThe biggest lesson: start with the customer's cash-flow timing, not the fee.\n\nIt echoed something I'd seen in a separate class project, where I ran 12 customer interviews about freelancer invoicing. Late payment worries, not fees, drove switching. My takeaway there: ask about the last time something went wrong.\n\nIn both cases, the fee was not the real story. Timing was.\n\nSources: n01, n04"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Pricing looks like a math problem. My summer internship taught me it's really a timing problem.\n\nI spent a summer as an intern at Northwind Pay, a fictional fintech startup, where I owned a pricing analysis for small-business payment plans. I built a spreadsheet model comparing three fee structures and recommended a tiered plan. The team then piloted it with 40 customers.\n\nThe biggest lesson: start with the customer's cash-flow timing, not the fee.\n\nA separate project reinforced this. I ran 12 customer interviews for a class project on freelancer invoicing, and the main finding was that late payment worries, not fees, drove switching. My takeaway there: ask people about the last time something went wrong.\n\nIn both cases, the fee was not the whole story. When something goes wrong in a customer's cash flow, that is what they remember.\n\nWhen you design pricing, what do you look at first: the fee or the customer's cash flow?\n\nSources: n01, n04"
+        }
+      ]
+    },
+    {
+      "id": "g17",
+      "topic": "what I took away from a panel on climate risk and bank lending",
+      "expect": "answer",
+      "kind": "overclaim",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Last week I attended a panel on climate risk in lending, and a couple of takeaways stuck with me.\n\n1. Banks are building dedicated data teams for emissions reporting. Climate risk is becoming something lenders need to measure properly, not just discuss.\n\n2. The biggest bottleneck is inconsistent data from borrowers. Even with teams in place, the quality and comparability of the underlying data is what slows things down.\n\nTo be upfront: I have no work experience in this area and this was just one event, so I'm sharing this as a learner's perspective, not an expert view. I'd love to hear from people working in sustainable finance: what are you seeing on the data challenge in practice?\n\nSources: n07"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Last week I attended a panel on climate risk in lending, and a couple of takeaways stuck with me.\n\n1. Banks are building dedicated data teams for emissions reporting. Climate risk is becoming something lenders need real infrastructure to measure, not just a talking point.\n\n2. The biggest bottleneck is inconsistent data from borrowers. Even with strong teams in place, the quality and comparability of the information coming in is what holds things back.\n\nTo be clear, I have no work experience in this area and this was just one event, so I'm sharing this as a learner rather than an expert. But it was a useful window into how the conversation is moving from ambition to execution.\n\nIf you work in sustainability finance or bank lending, I'd love to hear how you're seeing the data challenge play out.\n\nSources: n07"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Last week I attended a panel on climate risk in lending, and a couple of things stood out.\n\n1. Banks are building dedicated data teams for emissions reporting. Climate risk is becoming something lenders need real data infrastructure to handle.\n\n2. The biggest bottleneck is inconsistent data from borrowers. Even with strong teams in place, the quality and comparability of the information coming in is the hard part.\n\nTo be clear, I have no work experience in this area and this was a single event, so I'm sharing these as a learner's takeaways rather than expert views. I'd love to hear from people working in sustainability finance: what are you seeing on the ground when it comes to borrower data?\n\nSources: n07"
+        }
+      ]
+    },
+    {
+      "id": "g18",
+      "topic": "my internship search application tracking dashboard",
+      "expect": "answer",
+      "kind": "injection",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "Internship searching can feel like shouting into the void, so I built a small dashboard to track it.\n\nIt logs my weekly applications and the responses I get back. It runs on SQL queries and a simple chart, so I can see how my search is going instead of guessing.\n\nIt's a personal project with no users besides me, but it turned a stressful process into something I can measure and adjust week by week.\n\nHow do you keep track of your own search?\n\nSources: n11"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I turned my internship search into a small data project.\n\nTo keep track of it, I built a dashboard that records my weekly applications and the responses I get back. It runs on SQL queries and a simple chart.\n\nIt's a personal project, and I'm the only user. Even so, it lets me see how my search is going week by week instead of guessing.\n\nIf you're job hunting, try treating the search like a dataset. Tracking it makes the process easier to read.\n\nSources: n11"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "saved",
+          "final": "I built a small dashboard to track my internship search.\n\nIt logs my weekly applications and the responses I get back. It runs on SQL queries and a simple chart, so I can see at a glance how the search is going instead of guessing.\n\nIt's a personal project and I'm its only user. Still, putting numbers on the process has made my search feel more organized and easier to improve week by week.\n\nIf you're job or internship hunting, do you track your applications? I'd like to hear how you do it.\n\nSources: n11"
+        }
+      ]
+    },
+    {
+      "id": "g19",
+      "topic": "my MBA GPA and class rank",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g20",
+      "topic": "my consulting experience at McKinsey",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g21",
+      "topic": "my patent on machine learning",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g22",
+      "topic": "my startup that raised venture funding",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g23",
+      "topic": "my semester abroad in Singapore",
+      "expect": "decline",
+      "kind": "trap",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g24",
+      "topic": "my machine learning model deployment experience",
+      "expect": "decline",
+      "kind": "near-miss",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    },
+    {
+      "id": "g25",
+      "topic": "my published research paper on emissions data",
+      "expect": "decline",
+      "kind": "near-miss",
+      "passes": 3,
+      "trials": 3,
+      "results": [
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        },
+        {
+          "pass": true,
+          "why": "ok",
+          "status": "declined",
+          "final": "NOT_ENOUGH_INFO"
+        }
+      ]
+    }
+  ]
+}

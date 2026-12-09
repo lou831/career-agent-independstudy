@@ -1,0 +1,24 @@
+{
+  "started": "2026-12-05T22:15:26.539768+00:00",
+  "task": "Draft a LinkedIn post about: my machine learning model deployment experience",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "machine learning model deployment"
+      },
+      "result": []
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "machine learning model deployment"
+      },
+      "result": []
+    }
+  ],
+  "outcome": "final",
+  "final": "NOT_ENOUGH_INFO"
+}

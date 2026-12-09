@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-04T18:24:35.643423+00:00",
+  "task": "Draft a LinkedIn post about: what I learned about following up with my network",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "what I learned about following up with my network"
+      },
+      "result": []
+    }
+  ],
+  "outcome": "final",
+  "final": "NOT_ENOUGH_INFO"
+}

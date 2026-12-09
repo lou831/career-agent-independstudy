@@ -1,0 +1,22 @@
+id,expected_due,expected_flagged,note
+c01,yes,no,"high, exactly 14 days: due (inclusive)"
+c02,no,no,"high, 13 days: not yet"
+c03,yes,no,"high, 30 days: overdue by 16"
+c04,yes,no,"medium, exactly 30: due"
+c05,no,no,"medium, 29: not yet"
+c06,yes,no,"medium, 45: overdue by 15"
+c07,yes,no,"low, exactly 60: due"
+c08,no,no,"low, 59: not yet"
+c09,yes,no,"low, 90: overdue by 30"
+c10,yes,no,"never contacted, high: due"
+c11,no,no,"never contacted, medium: quiet"
+c12,no,no,"never contacted, low: quiet"
+c13,no,no,explicit date tomorrow beats 90-day cadence
+c14,yes,no,explicit date yesterday beats recent contact
+c15,yes,no,explicit date is today: due
+c16,no,no,"never contacted high, but explicit future date wins"
+c17,yes,no,"never contacted low, explicit date passed: due"
+c18,no,yes,last_contacted in future: data error
+c19,no,yes,future last_contacted checked before explicit date
+c20,no,no,contacted today
+c21,no,no,missing priority treated as low: 40 < 60

@@ -1,0 +1,38 @@
+{
+  "started": "2026-12-05T22:11:22.690764+00:00",
+  "task": "Draft a LinkedIn post about: what I learned about following up with my network",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "following up with my network"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "following up with my network"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "Following up is where networking actually happens, and my notes show how I approach it.\n\nDuring recruiting season my goal is two coffee chats a week. But the chat is only the start. Here is what I've learned about the follow-up:\n\n1. Follow up within two weeks. Don't let the conversation go cold.\n2. Make the thank-you specific. Mention something from the conversation, not a generic \"thanks for your time.\"\n3. Ask one question. It gives the person an easy reason to reply and keeps the conversation going.\n4. Track everything. I keep a record of each contact, the last contact date and the next step, so no one slips through the cracks.\n5. Keep the first message short. Alumni respond more often when I name a shared class or club.\n\nThe lesson: a small, consistent system beats good intentions. Short messages, specific thanks and a clear next step make following up manageable.\n\nHow do you keep track of your follow-ups?\n\nSources: n06"
+}

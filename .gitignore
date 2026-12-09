@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+*.key
+
+# Real personal data: never commit
+# Leading slash = top-level folder only, so synthetic folders such as
+# data/synthetic/wiki_notes/ are still committed.
+/real/
+/vault/
+/wiki/
+/raw/
+/linkedin_export/
+traces/real/
+Connections.csv
+*.mbox
+*.eml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
+
+# Pending drafts may contain real content if the agent is ever run on real data
+queue/pending/
+queue/approved/
+queue/rejected/

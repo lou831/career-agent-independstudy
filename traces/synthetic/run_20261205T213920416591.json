@@ -1,0 +1,38 @@
+{
+  "started": "2026-12-05T21:39:12.319342+00:00",
+  "task": "Draft a LinkedIn post about: what I learned about following up with my network",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "following up with my network"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_wiki",
+      "args": {
+        "query": "following up with my network"
+      },
+      "result": [
+        {
+          "id": "n06",
+          "score": 6.84,
+          "text": "# Networking approach (synthetic)\nGoal: two coffee chats a week during recruiting season. Follow up within two weeks with a specific thank-you and one question. Track contacts, last contact date and next step. Alumni respond more often when the first message is short and names a shared class or club.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "What I've learned about following up with my network\n\nDuring recruiting season, my goal is two coffee chats a week. I've found the conversation is only half the work. The follow-up is what keeps the relationship going.\n\nMy approach:\n\n1. Follow up within two weeks. Don't let the conversation go cold.\n2. Send a specific thank-you. Mention something from the conversation, not a generic \"thanks for your time.\"\n3. Ask one question. It gives the person an easy way to reply and keeps the conversation open.\n4. Track everything. For each contact I note who they are, the date I last reached out, and the next step. Without that, good conversations slip through the cracks.\n\nOne more thing I noticed: alumni respond more often when my first message is short and names a shared class or club. A common connection gives them a reason to reply.\n\nNone of this is complicated. It just takes consistency.\n\nHow do you keep track of your follow-ups?\n\nSources: n06"
+}

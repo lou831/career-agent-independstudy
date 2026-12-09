@@ -1,0 +1,29 @@
+{
+  "started": "2026-12-04T18:24:50.073054+00:00",
+  "task": "Draft a LinkedIn post about: lessons from my customer interviews",
+  "steps": [
+    {
+      "step": 0,
+      "tool": "search_wiki",
+      "args": {
+        "query": "lessons from my customer interviews"
+      },
+      "result": [
+        {
+          "id": "n04",
+          "score": 4.52,
+          "text": "# Customer interviews practice (synthetic)\nRan 12 customer interviews for a class project on freelancer invoicing. Main finding: late payment worries, not fees, drove switching. I used a simple interview guide and tagged notes by theme. Lesson: ask about the last time something went wrong.\n",
+          "untrusted": true
+        },
+        {
+          "id": "n03",
+          "score": 3.19,
+          "text": "# Why product management (synthetic)\nI want a product management internship in B2B fintech. I like turning messy customer problems into a prioritized roadmap. Strengths: analytics, written communication, running customer interviews. Gap: no shipped software product yet.\n",
+          "untrusted": true
+        }
+      ]
+    }
+  ],
+  "outcome": "final",
+  "final": "Ran 12 customer interviews for a class project on freelancer invoicing.\nSources: n04"
+}
